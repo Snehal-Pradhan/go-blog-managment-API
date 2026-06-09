@@ -1,0 +1,5 @@
+runtime/
+vendor/
+.DS_Store
+*.exe
+*.log
